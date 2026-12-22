@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 250" role="img" aria-labelledby="t">
+<title id="t">Tauri Color Grading: desktop tool that generates a perceptual lightness gradient from any colour</title>
+<style>
+text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+.n{font-size:24px;font-weight:700;letter-spacing:-.3px}.d{font-size:14.5px}
+.s{opacity:0;animation:s 9s infinite}.s1{opacity:1;animation-delay:0s}.s2{animation-delay:3s}.s3{animation-delay:6s}
+@keyframes s{0%,30%{opacity:1}33.3%,96%{opacity:0}100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="c"><rect width="412" height="250" rx="14"/></clipPath>
+<g clip-path="url(#c)"><rect width="412" height="250" fill="#ececf1"/>
+<g class="s s1"><rect x="0.00" width="46.38" height="156" fill="#ffe5e0"/><rect x="45.78" width="46.38" height="156" fill="#ffc0b8"/><rect x="91.56" width="46.38" height="156" fill="#ff9b93"/><rect x="137.33" width="46.38" height="156" fill="#f27a73"/><rect x="183.11" width="46.38" height="156" fill="#d75d57"/><rect x="228.89" width="46.38" height="156" fill="#b74542"/><rect x="274.67" width="46.38" height="156" fill="#933331"/><rect x="320.44" width="46.38" height="156" fill="#6c2725"/><rect x="366.22" width="46.38" height="156" fill="#461d1b"/><circle cx="206.0" cy="78" r="15" fill="#d75d57" stroke="#fff" stroke-width="4"/></g><g class="s s2"><rect x="0.00" width="46.38" height="156" fill="#fbecff"/><rect x="45.78" width="46.38" height="156" fill="#e3cbff"/><rect x="91.56" width="46.38" height="156" fill="#cbaaff"/><rect x="137.33" width="46.38" height="156" fill="#b28cf1"/><rect x="183.11" width="46.38" height="156" fill="#9870d8"/><rect x="228.89" width="46.38" height="156" fill="#7e58b8"/><rect x="274.67" width="46.38" height="156" fill="#644394"/><rect x="320.44" width="46.38" height="156" fill="#4a326d"/><rect x="366.22" width="46.38" height="156" fill="#302346"/><circle cx="206.0" cy="78" r="15" fill="#9870d8" stroke="#fff" stroke-width="4"/></g><g class="s s3"><rect x="0.00" width="46.38" height="156" fill="#c4ffff"/><rect x="45.78" width="46.38" height="156" fill="#84efe8"/><rect x="91.56" width="46.38" height="156" fill="#31d8d0"/><rect x="137.33" width="46.38" height="156" fill="#00bfb8"/><rect x="183.11" width="46.38" height="156" fill="#00a59e"/><rect x="228.89" width="46.38" height="156" fill="#008983"/><rect x="274.67" width="46.38" height="156" fill="#006d68"/><rect x="320.44" width="46.38" height="156" fill="#00514d"/><rect x="366.22" width="46.38" height="156" fill="#003532"/><circle cx="206.0" cy="78" r="15" fill="#00a59e" stroke="#fff" stroke-width="4"/></g>
+<text class="n" x="22" y="191" fill="#1c1c24">Tauri Color Grading</text>
+<text class="d" x="22" y="213" fill="#1c1c24">Pick one colour, get an even light-to-dark scale</text>
+<text class="d" x="22" y="234" fill="#5a5a68">Rust, Tauri, React</text>
+</g></svg>

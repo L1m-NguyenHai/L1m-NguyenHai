@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 250" role="img" aria-labelledby="t">
+<title id="t">GuideTar: guitar learning app that recognises chords from an MP3 or a YouTube link</title>
+<style>
+text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+.n{font-size:24px;font-weight:700;letter-spacing:-.3px}.d{font-size:14.5px}
+.s{opacity:0;animation:s 9s infinite}.s1{opacity:1;animation-delay:0s}.s2{animation-delay:3s}.s3{animation-delay:6s}
+@keyframes s{0%,30%{opacity:1}33.3%,96%{opacity:0}100%{opacity:1}}.q{animation:9s infinite cubic-bezier(.6,0,.2,1)}
+.q0{animation-name:q0}@keyframes q0{0%,29%,100%{transform:none}33.3%,62%{transform:translate(-94px,-21px)}66.6%,96%{transform:translate(-94px,0px)}}
+.q1{animation-name:q1}@keyframes q1{0%,29%,100%{transform:none}33.3%,62%{transform:translate(0px,-21px)}66.6%,96%{transform:translate(94px,42px)}}
+.q2{animation-name:q2}@keyframes q2{0%,29%,100%{transform:none}33.3%,62%{transform:translate(0px,0px)}66.6%,96%{transform:translate(188px,-21px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="c"><rect width="412" height="250" rx="14"/></clipPath>
+<g clip-path="url(#c)"><rect width="412" height="250" fill="#ffc93c"/>
+<rect y="14" width="412" height="130" fill="#5b2c17"/><rect x="38" y="14" width="8" height="130" fill="#f7e8c8"/><rect x="140" y="14" width="3" height="130" fill="#c9a26a"/><rect x="234" y="14" width="3" height="130" fill="#c9a26a"/><rect x="328" y="14" width="3" height="130" fill="#c9a26a"/><circle cx="281" cy="79" r="8" fill="#f7e8c8" opacity=".55"/><path d="M0 26H412" stroke="#f3dfb6" stroke-width="1.20"/><path d="M0 47H412" stroke="#f3dfb6" stroke-width="1.65"/><path d="M0 68H412" stroke="#f3dfb6" stroke-width="2.10"/><path d="M0 89H412" stroke="#f3dfb6" stroke-width="2.55"/><path d="M0 110H412" stroke="#f3dfb6" stroke-width="3.00"/><path d="M0 131H412" stroke="#f3dfb6" stroke-width="3.45"/><circle class="q q0" cx="281" cy="110" r="11" fill="#ffc93c" stroke="#3a1a0c" stroke-width="2"/><circle class="q q1" cx="187" cy="89" r="11" fill="#ffc93c" stroke="#3a1a0c" stroke-width="2"/><circle class="q q2" cx="93" cy="47" r="11" fill="#ffc93c" stroke="#3a1a0c" stroke-width="2"/><text class="s s1" x="390" y="192" text-anchor="end" font-size="30" font-weight="800" fill="#3a1a0c">C</text><text class="s s2" x="390" y="192" text-anchor="end" font-size="30" font-weight="800" fill="#3a1a0c">Am</text><text class="s s3" x="390" y="192" text-anchor="end" font-size="30" font-weight="800" fill="#3a1a0c">G</text>
+<text class="n" x="22" y="191" fill="#2f1509">GuideTar</text>
+<text class="d" x="22" y="213" fill="#2f1509">Learn guitar, with chords read from any MP3 or YouTube</text>
+<text class="d" x="22" y="234" fill="#6b3a10">Flutter, FastAPI, Supabase</text>
+</g></svg>

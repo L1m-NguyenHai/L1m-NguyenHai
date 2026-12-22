@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 250" role="img" aria-labelledby="t">
+<title id="t">Open Harness: AI workspace for Windows that runs local models and masks personal data sent online</title>
+<style>
+text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+.n{font-size:24px;font-weight:700;letter-spacing:-.3px}.d{font-size:14.5px}
+.k{animation:k 7s infinite}.k2{animation-delay:.3s}@keyframes k{0%,28%{transform:scaleX(0)}36%,90%{transform:none}97%,100%{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="c"><rect width="412" height="250" rx="14"/></clipPath>
+<g clip-path="url(#c)"><rect width="412" height="250" fill="#4650d2"/>
+<path d="M34 26h298a12 12 0 0 1 12 12v72a12 12 0 0 1-12 12H72l-24 20v-20H34a12 12 0 0 1-12-12V38a12 12 0 0 1 12-12z" fill="#fff"/><text x="42" y="66" font-size="21" font-weight="400" fill="#1b1f4b" textLength="104">My name is</text><text x="154" y="66" font-size="21" font-weight="700" fill="#1b1f4b" textLength="80">Lan Anh</text><text x="42" y="100" font-size="21" font-weight="400" fill="#1b1f4b" textLength="116">and I live in</text><text x="166" y="100" font-size="21" font-weight="700" fill="#1b1f4b" textLength="40">Huế</text><g class="k" style="transform-origin:150px 0"><rect x="150" y="45" width="88" height="28" rx="5" fill="#ff7a59"/><text x="194.0" y="65" text-anchor="middle" font-size="17" font-weight="700" fill="#2b0d04">name</text></g><g class="k k2" style="transform-origin:162px 0"><rect x="162" y="79" width="50" height="28" rx="5" fill="#ff7a59"/><text x="187.0" y="99" text-anchor="middle" font-size="17" font-weight="700" fill="#2b0d04">city</text></g><path d="M366 62v-9a11 11 0 0 1 22 0v9" fill="none" stroke="#fff" stroke-width="5"/><rect x="358" y="62" width="38" height="31" rx="6" fill="#ffb59f"/><circle cx="377" cy="77" r="4.5" fill="#2b0d04"/>
+<text class="n" x="22" y="191" fill="#ffffff">Open Harness</text>
+<text class="d" x="22" y="213" fill="#ffffff">Local AI workspace that hides personal data when online</text>
+<text class="d" x="22" y="234" fill="#dcdfff">Rust, Tauri, React</text>
+</g></svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 250" role="img" aria-labelledby="t">
+<title id="t">Sentiment-Masking-Bert: API serving PhoBERT for masking and XLM-RoBERTa for sentiment</title>
+<style>
+text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+.n{font-size:24px;font-weight:700;letter-spacing:-.3px}.d{font-size:14.5px}
+.s{opacity:0;animation:s 9s infinite}.s1{opacity:1;animation-delay:0s}.s2{animation-delay:3s}.s3{animation-delay:6s}
+@keyframes s{0%,30%{opacity:1}33.3%,96%{opacity:0}100%{opacity:1}}.r{animation:r 9s infinite cubic-bezier(.5,0,.2,1)}@keyframes r{0%,29%,100%{transform:none}33.3%,62%{transform:translateX(-84px)}66.6%,96%{transform:translateX(-168px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="c"><rect width="412" height="250" rx="14"/></clipPath>
+<g clip-path="url(#c)"><rect width="412" height="250" fill="#ffb3c7"/>
+<text class="s s1" x="22" y="54" font-size="27" font-weight="700" fill="#4a0f2b">Phở này ngon quá!</text><text class="s s2" x="22" y="54" font-size="27" font-weight="700" fill="#4a0f2b">Phở này cũng tạm.</text><text class="s s3" x="22" y="54" font-size="27" font-weight="700" fill="#4a0f2b">Phở nguội mất rồi.</text><circle class="r" cx="224" cy="110" r="37" fill="#fff"/><g transform="translate(56 110)"><circle r="28" fill="#ff6b6b"/><circle cx="-9" cy="-6" r="3.4" fill="#2b0718"/><circle cx="9" cy="-6" r="3.4" fill="#2b0718"/><path d="M-11 13q11-11 22 0" fill="none" stroke="#2b0718" stroke-width="3.4" stroke-linecap="round"/></g><g transform="translate(140 110)"><circle r="28" fill="#ffd166"/><circle cx="-9" cy="-6" r="3.4" fill="#2b0718"/><circle cx="9" cy="-6" r="3.4" fill="#2b0718"/><path d="M-11 10h22" fill="none" stroke="#2b0718" stroke-width="3.4" stroke-linecap="round"/></g><g transform="translate(224 110)"><circle r="28" fill="#3ecf8e"/><circle cx="-9" cy="-6" r="3.4" fill="#2b0718"/><circle cx="9" cy="-6" r="3.4" fill="#2b0718"/><path d="M-11 6q11 12 22 0" fill="none" stroke="#2b0718" stroke-width="3.4" stroke-linecap="round"/></g>
+<text class="n" x="22" y="191" fill="#3a0a20">Sentiment-Masking-Bert</text>
+<text class="d" x="22" y="213" fill="#3a0a20">Reads the feeling in Vietnamese text and masks key words</text>
+<text class="d" x="22" y="234" fill="#7a2349">PhoBERT, XLM-RoBERTa, FastAPI</text>
+</g></svg>
